@@ -1,4 +1,4 @@
-## Interface: 11504
+## Interface: 16001, 11509, 20506
 ## Title: Broker Pet Happiness
 ## Notes: A simple broker (LDB) that shows information about your pet's happiness.
 ## Version: @project-version@
